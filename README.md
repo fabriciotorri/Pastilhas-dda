@@ -1,4 +1,4 @@
-# 🏭 Sistema de Controle de Estoque de Pastilhas – DDA Metalúrgica
+# 🏭 Sistema de Controle de Estoque de Pastilhas – Pastilha Fácil
 
 Sistema web desenvolvido para gerenciamento e controle de estoque de pastilhas industriais utilizadas em processos de usinagem.
 
